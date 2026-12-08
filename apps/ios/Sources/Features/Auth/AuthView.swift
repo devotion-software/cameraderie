@@ -26,9 +26,11 @@ struct AuthView: View {
             ScrollView {
                 VStack(spacing: 20) {
                     VStack(spacing: 4) {
-                        Image(systemName: "photo.stack.fill")
-                            .font(.system(size: 48))
-                            .foregroundStyle(.tint)
+                        Image("Logo")
+                            .resizable()
+                            .scaledToFit()
+                            .frame(width: 72, height: 72)
+                            .accessibilityHidden(true)
                         Text("Cameraderie")
                             .font(.largeTitle.bold())
                         Text("Private photo & video sharing")

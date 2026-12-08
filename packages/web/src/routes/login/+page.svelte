@@ -3,6 +3,7 @@
   import { page } from '$app/state';
   import { authClient, signIn, useSession } from '$lib/auth';
   import { slide } from 'svelte/transition';
+  import Logo from '$lib/components/Logo.svelte';
 
   const session = useSession();
   const redirectTo = $derived(page.url.searchParams.get('redirect') || '/groups');
@@ -113,6 +114,7 @@
 
 <div class="auth">
   <div class="card">
+    <div class="auth-logo"><Logo size={56} /></div>
     <p class="eyebrow">Cameraderie</p>
     <h1>Welcome</h1>
     <p class="muted">Private groups for full-fidelity photos and videos.</p>
@@ -224,6 +226,9 @@
   .auth {
     max-width: 400px;
     margin: 64px auto;
+  }
+  .auth-logo {
+    margin-bottom: 14px;
   }
   .auth .card {
     border-radius: var(--radius-lg);

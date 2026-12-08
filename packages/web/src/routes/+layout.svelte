@@ -7,6 +7,7 @@
   import { api } from '$lib/api';
   import type { Profile } from '$lib/types';
   import Avatar from '$lib/components/Avatar.svelte';
+  import Logo from '$lib/components/Logo.svelte';
   import ConfirmDialog from '$lib/components/ConfirmDialog.svelte';
 
   let { children } = $props();
@@ -72,6 +73,7 @@
 <header class="topbar">
   <div class="topbar-inner glass">
     <a class="brand" href="/">
+      <Logo size={28} />
       <span class="brand-word">Cameraderie</span>
     </a>
     <div class="spacer"></div>
@@ -211,7 +213,7 @@
   }
   .brand {
     display: inline-flex;
-    align-items: baseline;
+    align-items: center;
     gap: 8px;
     color: var(--text);
   }
